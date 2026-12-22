@@ -1,6 +1,6 @@
 #pragma once
 
-// #define HELE_IMPLMENT
+// #define HELM_IMPLMENT
 
 void helm_init();
 void helm_add_file(const char* file_path);
@@ -10,7 +10,7 @@ void helm_add_lib_path(const char* lib_path);
 void helm_add_incl(const char* incl_path);
 void helm_set_exe_name(const char* exe_name);
 
-#ifdef HELE_IMPLMENT
+#ifdef HELM_IMPLMENT
 
 #include <errno.h>
 #include <stdio.h>

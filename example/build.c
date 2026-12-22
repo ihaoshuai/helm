@@ -1,4 +1,4 @@
-#define HELE_IMPLMENT
+#define HELM_IMPLMENT
 #include "../helm.h"
 
 void conf()
